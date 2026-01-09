@@ -1,6 +1,7 @@
-import { hello, helloName } from '../../display.js';
+export function hello(){
+  console.log("hello world");
+}
 
-hello();
-helloName('juan miguel');
-
-console.log('display activity demo finished');
+export function helloName(name){
+  console.log('hello', name);
+}
